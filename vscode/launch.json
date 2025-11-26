@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "NutriPlus.Main",
+      "projectName": "NutriPlus (MongoDB)"
+    },
+    {
+      "type": "java",
+      "name": "Run NutriPlus (MongoDB)",
+      "request": "launch",
+      "mainClass": "NutriPlus.Main",
+      "env": {
+        "NP_MONGO_URI": "mongodb://127.0.0.1:27017",
+        "NP_MONGO_DB": "nutriplus"
+      },
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
