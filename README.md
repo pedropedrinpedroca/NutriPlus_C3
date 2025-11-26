@@ -214,7 +214,7 @@ Essa configuração já injeta `NP_MONGO_URI` e `NP_MONGO_DB` com os valores pad
 
 ## 6) Vídeo demonstrativo (YouTube)
 
-> **https://youtu.be/**
+> **https://youtu.be/SphZ5I93iCI**
 
 ---
 
