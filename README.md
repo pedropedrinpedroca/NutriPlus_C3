@@ -263,9 +263,3 @@ Essa configuração já injeta `NP_MONGO_URI` e `NP_MONGO_DB` com os valores pad
 
   * Certifique-se de que o terminal está usando **UTF-8**.
   * Em alguns terminais, ajustar a fonte/locale resolve problemas de exibição.
-
----
-
-## 8) Licença
-
-Projeto para uso **acadêmico/educacional**, desenvolvido como trabalho da disciplina de Banco de Dados.
