@@ -28,8 +28,6 @@ Ele permite:
   - Água por dia em um intervalo.
   - Itens de uma refeição específica.
 
-Esta é a **versão C3**, que utiliza **MongoDB** (via driver Java) em vez da versão relacional anterior, em atendimento ao edital da disciplina.
-
 ---
 
 ## 2) Tecnologias utilizadas
